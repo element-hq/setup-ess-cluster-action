@@ -18,3 +18,5 @@ jobs:
 
       - name: Test action
         uses: ./
+        with:
+          ess-helm-ref: gaelg/upgrade-lightkube
